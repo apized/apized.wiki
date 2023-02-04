@@ -14,5 +14,5 @@ By adopting apized your API will provide:
 
 and will run on top of:
 
-- [Micronaut](#micronaut)
-- [Spring Boot](#spring-boot) [Planned]
+- [Micronaut](/apized/apized/wiki/Engine:-Micronaut) (default)
+- [Spring Boot](/apized/apized/wiki/Engine:-Spring-Boot) (planned)
