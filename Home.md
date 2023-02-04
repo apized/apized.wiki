@@ -4,13 +4,13 @@ underlying implementations to easily create a rich REST API.
 
 By adopting apized your API will provide:
 
-- [Enhanced REST endpoints](#enhanced-rest-endpoints)
-- [Audit trail](#audit-trail)
-- [Event publishing](#event-publishing)
-- [Behaviours](#behaviours)
-- [OpenAPI documentation](#openapi-documentation) (optional)
-- [Security](#security) (optional)
-- [Federation](#federation) (optional)
+- [Enhanced REST endpoints](/apized/apized/wiki/Feature:-Enhanced-REST-endpoints)
+- [Audit trail](/apized/apized/wiki/Feature:-Audit-trail)
+- [Event publishing](/apized/apized/wiki/Feature:-Event-publishing)
+- [Behaviours](/apized/apized/wiki/Feature:-Behaviours)
+- [OpenAPI documentation](/apized/apized/wiki/Feature:-OpenAPI-documentation) (optional)
+- [Security](/apized/apized/wiki/Feature:-Security) (optional)
+- [Federation](/apized/apized/wiki/Feature:-Federation) (optional)
 
 and will run on top of:
 
