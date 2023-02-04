@@ -1,5 +1,3 @@
-# Feature: Enhanced REST endpoints
-
 With apized your endpoints offer quite a bit more that your standard REST endpoint. You can ask for what you need and
 get exactly what you ask for, get many resources with a single request and make use of advanced filtering without having
 to write a single line of code beyond your model.

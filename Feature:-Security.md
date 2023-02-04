@@ -1,5 +1,3 @@
-# Feature: Security
-
 Our security is based on permissions to allow our users to have control as fine-grained or coarse grained as they wish.
 
 Permissions where designed to follow the following pattern [project].[model].[action].[id].[field].[value] where the
