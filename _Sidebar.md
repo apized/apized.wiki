@@ -2,7 +2,7 @@
 <details>
   <summary><a href="/apized/apized/wiki/features">Features</a></summary>
 
-- [Enhanced REST endpoints](/apized/apized/wiki/features)
+- [Enhanced REST endpoints](/apized/apized/wiki/features/enhanced)
 - [Audit trail](/apized/apized/wiki/features)
 - [Event publishing](/apized/apized/wiki/features)
 - [Behaviours](/apized/apized/wiki/features)
