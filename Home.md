@@ -1,5 +1,3 @@
-# Apized
-
 [Apized](https://apized.org) is modern JVM-based framework designed to make API development easier. It aims to give
 developers more time to focus on model definition and business logic implementation by automatically providing the
 underlying implementations to easily create a rich REST API.
