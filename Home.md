@@ -16,3 +16,7 @@ and will run on top of:
 
 - [Micronaut](/apized/apized/wiki/Engine:-Micronaut) (default)
 - [Spring Boot](/apized/apized/wiki/Engine:-Spring-Boot) (planned)
+
+## Example applications
+
+Example applications can be found [here](https://github.com/apized/samples).
