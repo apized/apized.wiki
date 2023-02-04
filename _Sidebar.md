@@ -16,5 +16,6 @@
 
 - [Micronaut](/apized/apized/wiki/Engine:-Micronaut) (default)
 - [Spring Boot](/apized/apized/wiki/Engine:-Spring-Boot) (planned)
+</details>
 
 [Getting started](/apized/apized/wiki/getting-started)
