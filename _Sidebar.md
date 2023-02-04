@@ -1,6 +1,6 @@
 [Home](/apized/apized/wiki)
 <details>
-  <summary><a href="/apized/apized/wiki/features">Features</a></summary>
+  <summary>Features</summary>
 
 - [Enhanced REST endpoints](/apized/apized/wiki/feature-enhanced)
 - [Audit trail](/apized/apized/wiki/feature-audit)
