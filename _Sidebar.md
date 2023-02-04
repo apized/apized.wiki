@@ -12,8 +12,9 @@
 </details>
 
 <details>
-    <summary>Features</summary>
-    - [Micronaut](/apized/apized/wiki/Engine:-Micronaut) (default)
-    - [Spring Boot](/apized/apized/wiki/Engine:-Spring-Boot) (planned)
+    <summary>Engines</summary>
+
+- [Micronaut](/apized/apized/wiki/Engine:-Micronaut) (default)
+- [Spring Boot](/apized/apized/wiki/Engine:-Spring-Boot) (planned)
 
 [Getting started](/apized/apized/wiki/getting-started)
