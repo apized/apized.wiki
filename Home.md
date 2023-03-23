@@ -9,6 +9,7 @@ By adopting apized your API will provide:
 - [Event publishing](/apized/apized/wiki/Feature:-Event-publishing)
 - [Behaviours](/apized/apized/wiki/Feature:-Behaviours)
 - [BDD Testing](/apized/apized/wiki/Feature:-BDD-Testing)
+- [Testing](/apized/apized/wiki/Feature:-Testing)
 - [OpenAPI documentation](/apized/apized/wiki/Feature:-OpenAPI-documentation) (optional)
 - [Security](/apized/apized/wiki/Feature:-Security) (optional)
 - [Federation](/apized/apized/wiki/Feature:-Federation) (optional)
